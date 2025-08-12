@@ -1,0 +1,12 @@
+#text {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 100;
+    justify-content: center;
+}
+
+h1 {
+    color: blue;
+    justify-items: stretch;
+}
